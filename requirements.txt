@@ -15,7 +15,7 @@ httpx==0.28.1
 idna==3.18
 mysqlclient==2.2.8
 oauthlib==3.3.1
-packaging==26.2
+packaging==26.4
 pillow==12.2.0
 pycparser==3.0
 pydantic==2.13.4

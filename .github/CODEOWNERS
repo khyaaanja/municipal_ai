@@ -1,0 +1,26 @@
+# Code ownership for municipal_ai
+# Maintainer reviews all changes
+* @khyaaanja
+
+# Critical configuration
+/.github/                      @khyaaanja
+/Dockerfile                    @khyaaanja
+/docker-compose.yml            @khyaaanja
+/requirements.txt              @khyaaanja
+/package.json                  @khyaaanja
+/playwright.config.ts          @khyaaanja
+
+# Security-sensitive
+/municipal_ai/settings.py      @khyaaanja
+/municipal_ai/security.py      @khyaaanja
+/core/auth/                    @khyaaanja
+/core/payments/                @khyaaanja
+/scripts/deploy*.sh            @khyaaanja
+
+# Database & migrations
+/*/migrations/                 @khyaaanja
+/manage.py                     @khyaaanja
+
+# Infrastructure
+/gunicorn.conf.py              @khyaaanja
+/.env.example                  @khyaaanja

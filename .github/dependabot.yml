@@ -1,0 +1,35 @@
+version: 2
+updates:
+  - package-ecosystem: pip
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 10
+    groups:
+      django-and-core:
+        patterns:
+          - "django*"
+          - "celery*"
+          - "redis*"
+          - "pydantic*"
+      security-tools:
+        patterns:
+          - "cryptography*"
+          - "pyjwt*"
+          - "oauthlib*"
+      testing:
+        patterns:
+          - "pytest*"
+          - "httpx*"
+          - "playwright*"
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 10

@@ -4,7 +4,7 @@ asgiref==3.11.1
 certifi==2026.5.20
 cffi==2.0.0
 charset-normalizer==3.4.7
-cryptography==48.0.0
+cryptography==50.0.2
 defusedxml==0.7.1
 distro==1.9.0
 Django==6.0.6
@@ -14,13 +14,13 @@ httpcore==1.0.9
 httpx==0.28.1
 idna==3.18
 mysqlclient==2.2.8
-oauthlib==3.3.1
+oauthlib==4.0.1
 packaging==26.2
 pillow==12.2.0
 pycparser==3.0
 pydantic==2.13.4
 pydantic_core==2.46.4
-PyJWT==2.13.0
+PyJWT==2.15.1
 pyotp==2.10.0
 python-dotenv==1.2.2
 python3-openid==3.2.0
